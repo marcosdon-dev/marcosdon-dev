@@ -75,7 +75,7 @@ Descoberta de leads, briefing e geração de sites. O cliente recebe uma prévia
 `JavaScript` `IA` `Vercel`
 
 ### 🚗 Site para cliente · CFC União Auto Escola
-**[cfc-uniao-pink.vercel.app](https://cfc-uniao-pink.vercel.app)**
+**[uniaoautoescolacfc.com.br](https://uniaoautoescolacfc.com.br)**
 
 Site de autoescola focado em conversão pelo WhatsApp.
 
