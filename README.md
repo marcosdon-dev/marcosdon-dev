@@ -40,6 +40,9 @@ Faço o caminho inteiro sozinho: conversa com o cliente, produto, código, IA, d
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
@@ -73,6 +76,11 @@ Agenda on-line para negócio de hora marcada, com uma atendente de IA que conver
 Descoberta de leads, briefing e geração de sites. O cliente recebe uma prévia grátis do próprio site antes de fechar.
 
 `JavaScript` `IA` `Vercel`
+
+### 🏋️ Forge Protocol · projeto de estudo
+SaaS para academia: treino, dieta e suplementação personalizados por IA, mais a gestão da academia. Tem app do aluno white-label (PWA), check-in por QR code, painel do dono, área do professor para revisar os protocolos e importação de alunos por CSV.
+
+`Next.js` `React` `TypeScript` `Supabase` `Stripe` `Tailwind`
 
 ### 🚗 Site para cliente · CFC União Auto Escola
 **[uniaoautoescolacfc.com.br](https://uniaoautoescolacfc.com.br)**
