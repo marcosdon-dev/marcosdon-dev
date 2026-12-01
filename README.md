@@ -1,6 +1,13 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05010F,45:3A0CA3,100:00E5FF&height=230&section=header&text=MARCOS%20DON&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=SAAS%20%7C%20IA%20%7C%20PRODUTO%20PARA%20NEG%C3%93CIO%20LOCAL&descAlignY=60&descSize=17&animation=fadeIn" alt="Marcos Don">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:05010F,35:240046,65:3A0CA3,100:00E5FF&height=280&section=header&text=MARCOS%20DON&fontSize=86&fontColor=FFFFFF&stroke=00E5FF&strokeWidth=2&fontAlignY=40&desc=%E2%9A%A1%20FULL%20STACK%20%C2%B7%20SAAS%20%C2%B7%20IA%20PARA%20NEG%C3%93CIO%20LOCAL%20%E2%9A%A1&descAlignY=63&descSize=19&animation=twinkling" alt="Marcos Don">
+
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-00E5FF?style=flat-square&labelColor=05010F" alt="Status online">
+  <img src="https://img.shields.io/badge/BASE-S%C3%83O%20PAULO%20%C2%B7%20BR-3A0CA3?style=flat-square&labelColor=05010F" alt="São Paulo">
+  <img src="https://img.shields.io/badge/FOUNDER-PILAR%20STUDIO-7B2CBF?style=flat-square&labelColor=05010F" alt="Founder Pilar Studio">
+  <img src="https://komarev.com/ghpvc/?username=marcosdon-dev&label=VISITAS&color=00E5FF&style=flat-square&labelColor=05010F" alt="Visitas">
+</p>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=800&color=00E5FF&center=true&vCenter=true&width=760&lines=BOOTING+PILAR.SYSTEM...;ATENDENTE+IA+NO+WHATSAPP%3A+ONLINE;AGENDA+%2B+FINANCEIRO+%2B+CLUBE%3A+EM+PRODU%C3%87%C3%83O;DO+BRIEFING+AO+DEPLOY+%E2%9A%A1" alt="Typing">
 
@@ -61,25 +68,16 @@ Agenda on-line para negócio de hora marcada, com uma atendente de IA que conver
 `Node.js` `Express` `SQLite` `Claude API` `WhatsApp` `Railway`
 
 ### 🌐 Pilar Studio · sites com IA para negócio local
-**[pilar-studio.vercel.app](https://pilar-studio.vercel.app)**
+**[studiopilar.com.br](https://studiopilar.com.br)**
 
 Descoberta de leads, briefing e geração de sites. O cliente recebe uma prévia grátis do próprio site antes de fechar.
 
 `JavaScript` `IA` `Vercel`
 
-### 💍 Noivar · SaaS de sites de casamento
-**[noivar-theta.vercel.app](https://noivar-theta.vercel.app)**
+### 🚗 Site para cliente · CFC União Auto Escola
+**[cfc-uniao-pink.vercel.app](https://cfc-uniao-pink.vercel.app)**
 
-Plataforma multi-tenant para criar o site do casamento em minutos: RSVP por link único, lista de presentes com Pix e convite digital para WhatsApp.
-
-`TypeScript` `Multi-tenant` `Vercel`
-
-### 🖨️ Sites para clientes
-
-| Cliente | O que foi feito |
-|---|---|
-| **[Kairós Gráfica e Design](https://kairos-grafica.vercel.app)** | Site de gráfica rápida com pedido pelo WhatsApp e IA de criação de arte |
-| **[CFC União Auto Escola](https://cfc-uniao-pink.vercel.app)** | Site de autoescola focado em conversão pelo WhatsApp |
+Site de autoescola focado em conversão pelo WhatsApp.
 
 > O código dos produtos é fechado. Os links acima são os sistemas e sites no ar.
 
@@ -90,6 +88,7 @@ Plataforma multi-tenant para criar o site do casamento em minutos: RSVP por link
 ### 📫 Contato
 
 <a href="https://marcos-apresentation.vercel.app"><img src="https://img.shields.io/badge/Portfólio-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfólio"></a>
+<a href="https://studiopilar.com.br"><img src="https://img.shields.io/badge/Pilar_Studio-7B2CBF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Pilar Studio"></a>
 <a href="https://agenda.studiopilar.com.br"><img src="https://img.shields.io/badge/Pilar_Agenda-3A0CA3?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Pilar Agenda"></a>
 <a href="https://instagram.com/somospilarstudio"><img src="https://img.shields.io/badge/@somospilarstudio-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 
